@@ -44,7 +44,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> itxn_field         </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
 <tr> <td> itxn_submit        </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
 <tr> <td> itxn               </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
-<tr> <td> itxna              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
+<tr> <td> itxna              </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
 <tr> <td> txnas              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> gtxnas             </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> gtxnsas            </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
