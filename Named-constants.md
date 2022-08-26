@@ -170,3 +170,36 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tr> <td> AssetCreator  </td> <td> 5      </td> <td> :x: </td>  </tr>
 </tbody>
 </table>
+
+## `app_params_get`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> AppApprovalProgram  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppClearStateProgram  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppGlobalNumUint  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppGlobalNumByteSlice  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppLocalNumUint  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppLocalNumByteSlice  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppExtraProgramPages  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppCreator  </td> <td> 5      </td> <td> :x: </td>  </tr>
+<tr> <td> AppAddress  </td> <td> 5      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
+
+## `acct_params_get`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> AcctBalance  </td> <td> 6      </td> <td> :x: </td>  </tr>
+<tr> <td> AcctMinBalance  </td> <td> 6      </td> <td> :x: </td>  </tr>
+<tr> <td> AcctAuthAddr  </td> <td> 6      </td> <td> :x: </td>  </tr>
+
+</tbody>
+</table>
