@@ -111,3 +111,62 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tr> <td> CallerApplicationAddress  </td> <td> 6      </td> <td> :x: </td>  </tr>
 </tbody>
 </table>
+
+## `base64_decode`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> URLEncoding  </td> <td> 7      </td> <td> :x: </td>  </tr>
+<tr> <td> StdEncoding  </td> <td> 7      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
+
+## `json_ref`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> JSONString  </td> <td> 7      </td> <td> :x: </td>  </tr>
+<tr> <td> JSONUint64  </td> <td> 7      </td> <td> :x: </td>  </tr>
+<tr> <td> JSONObject  </td> <td> 7      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
+
+## `asset_holding_get`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> AssetBalance  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetFrozen  </td> <td> 2      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
+
+## `asset_params_get`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> AssetTotal  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetDecimals  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetDefaultFrozen  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetUnitName  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetName  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetURL  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetMetadataHash  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetManager  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetReserve  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetFreeze  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetClawback  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> AssetCreator  </td> <td> 5      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
