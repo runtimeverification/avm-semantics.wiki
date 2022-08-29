@@ -108,7 +108,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> setbit            </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
 <tr> <td> getbyte           </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
 <tr> <td> setbyte           </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> min_balance       </td> <td> 3      </td> <td> :x:                </td> <td> 1      </td> </tr>
+<tr> <td> min_balance       </td> <td> 3      </td> <td> :heavy_check_mark:                </td> <td> 1      </td> </tr>
 <tr> <td> pushbytes bytes   </td> <td> 3      </td> <td>:heavy_check_mark:  </td> <td> 1      </td> </tr>
 <tr> <td> pushint uint      </td> <td> 3      </td> <td>:heavy_check_mark:  </td> <td> 1      </td> </tr>
 </tbody>
