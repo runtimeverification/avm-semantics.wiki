@@ -201,5 +201,25 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tr> <td> AcctMinBalance  </td> <td> 6      </td> <td> :x: </td>  </tr>
 <tr> <td> AcctAuthAddr  </td> <td> 6      </td> <td> :x: </td>  </tr>
 
+## `itxn_field`
+
+
+## `ecdsa_verify`
+
+<table>
+<thead>
+<tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> unknown  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> pay  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> keyreg  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> acfg  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> axfer  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> afrz  </td> <td>       </td> <td> :x: </td>  </tr>
+<tr> <td> appl  </td> <td>       </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
+
 </tbody>
 </table>
