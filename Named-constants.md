@@ -200,6 +200,8 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tr> <td> AcctBalance  </td> <td> 6      </td> <td> :x: </td>  </tr>
 <tr> <td> AcctMinBalance  </td> <td> 6      </td> <td> :x: </td>  </tr>
 <tr> <td> AcctAuthAddr  </td> <td> 6      </td> <td> :x: </td>  </tr>
+</tbody>
+</table>
 
 ## `ecdsa_verify`
 
