@@ -22,9 +22,9 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tbody>
 <tr> <td> Sender  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
 <tr> <td> Fee  </td> <td> 1     </td> <td> :x: </td>  </tr>
-<tr> <td> FirstValid  </td> <td> 1     </td> <td> :x: </td>  </tr>
-<tr> <td> FirstValidTime  </td> <td> 1     </td> <td> :x: </td>  </tr>
-<tr> <td> LastValid  </td> <td> 1     </td> <td> :x: </td>  </tr>
+<tr> <td> FirstValid  </td> <td> 1     </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> FirstValidTime  </td> <td> 1     </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> LastValid  </td> <td> 1     </td> <td> :heavy_check_mark: </td>  </tr>
 <tr> <td> Note  </td> <td> 1     </td> <td> :x: </td>  </tr>
 <tr> <td> Lease  </td> <td> 1     </td> <td> :x: </td>  </tr>
 <tr> <td> Receiver  </td> <td> 1     </td> <td> :heavy_check_mark: </td>  </tr>
