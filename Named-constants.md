@@ -94,15 +94,15 @@ These constants are usable, each group with specific opcodes, in Teal syntax, to
 <tr> <th> Name        </th> <th> TEAL V </th> <th> Status </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> MinTxnFee  </td> <td> 1      </td> <td> :x: </td>  </tr>
-<tr> <td> MinBalance  </td> <td> 1      </td> <td> :x: </td>  </tr>
-<tr> <td> MaxTxnLife  </td> <td> 1      </td> <td> :x: </td>  </tr>
-<tr> <td> ZeroAddress  </td> <td> 1      </td> <td> :x: </td>  </tr>
-<tr> <td> GroupSize  </td> <td> 1      </td> <td> :x: </td>  </tr>
+<tr> <td> MinTxnFee  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> MinBalance  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> MaxTxnLife  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> ZeroAddress  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
+<tr> <td> GroupSize  </td> <td> 1      </td> <td> :heavy_check_mark: </td>  </tr>
 <tr> <td> LogicSigVersion  </td> <td> 2      </td> <td> :x: </td>  </tr>
 <tr> <td> Round  </td> <td> 2      </td> <td> :x: </td>  </tr>
 <tr> <td> LatestTimestamp  </td> <td> 2      </td> <td> :x: </td>  </tr>
-<tr> <td> CurrentApplicationID  </td> <td> 2      </td> <td> :x: </td>  </tr>
+<tr> <td> CurrentApplicationID  </td> <td> 2      </td> <td> :heavy_check_mark: </td>  </tr>
 <tr> <td> CreatorAddress  </td> <td> 3      </td> <td> :x: </td>  </tr>
 <tr> <td> CurrentApplicationAddress  </td> <td> 5      </td> <td> :x: </td>  </tr>
 <tr> <td> GroupID  </td> <td> 5      </td> <td> :x: </td>  </tr>
