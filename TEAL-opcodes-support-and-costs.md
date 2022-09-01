@@ -39,7 +39,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> extract_uint32     </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> extract_uint64     </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> app_params_get     </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
-<tr> <td> log                </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
+<tr> <td> log                </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> itxn_begin         </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
 <tr> <td> itxn_field         </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
 <tr> <td> itxn_submit        </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
