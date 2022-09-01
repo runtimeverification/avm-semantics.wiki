@@ -13,7 +13,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> itxn_next          </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
 <tr> <td> gitxn t f          </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
 <tr> <td> gitxna t f i       </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> gloadss            </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
+<tr> <td> gloadss            </td> <td> 6      </td> <td> :heavy_check_mark: </td> <td> 1   </td> </tr>
 <tr> <td> itxnas f           </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
 <tr> <td> gitxnas t f        </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
 </tbody>
@@ -59,9 +59,9 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> divmodw           </td> <td> 4      </td> <td> :heavy_check_mark:    </td> <td> 20      </td> </tr>
-<tr> <td> gload t i         </td> <td> 4      </td> <td> :x:                   </td> <td> 1      </td> </tr>
-<tr> <td> gloads i          </td> <td> 4      </td> <td> :x:                   </td> <td> 1      </td> </tr>
+<tr> <td> divmodw           </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 20      </td> </tr>
+<tr> <td> gload t i         </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
+<tr> <td> gloads i          </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1     </td> </tr>
 <tr> <td> gaid t            </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> gaids             </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
 <tr> <td> callsub target    </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
