@@ -1,5 +1,23 @@
 The purpose of the page is to keep track which opcodes are supported by our TEAL interpreter.
 
+## TEAL v7
+
+<table>
+<thead>
+<tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> replace2 s  </td> <td> 7      </td> <td> :x: </td> <td> 1   </td> </tr>
+<tr> <td> replace3    </td> <td> 7      </td> <td> :x: </td> <td> 1  </td> </tr>
+<tr> <td> base64_decode e   </td> <td> 7      </td> <td> :x: </td> <td> 1 + 1 per 16 bytes of A   </td> </tr>
+<tr> <td> json_ref r        </td> <td> 7      </td> <td> :x: </td> <td> 25 + 2 per 7 bytes of A   </td> </tr>
+<tr> <td> ed25519verify_bare          </td> <td> 7      </td> <td> :x: </td> <td> 1900   </td> </tr>
+<tr> <td> sha3_256       </td> <td> 7      </td> <td> :x: </td> <td> 130   </td> </tr>
+<tr> <td> vrf_verify s            </td> <td> 7      </td> <td> :x: </td> <td> 5700   </td> </tr>
+<tr> <td> block f         </td> <td> 7      </td> <td> :x: </td> <td> 1   </td> </tr>
+</tbody>
+</table>
+
 ## TEAL v6
 
 <table>
