@@ -1,5 +1,20 @@
 The purpose of the page is to keep track which opcodes are supported by our TEAL interpreter.
 
+## Pseudo-ops
+
+<table>
+<thead>
+<tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
+</thead>
+<tbody>
+<tr> <td> int i </td> <td> ?      </td> <td> :heavy_check_mark: </td> <td> ?   </td> </tr>
+<tr> <td> byte b    </td> <td> ?      </td> <td> :heavy_check_mark: </td> <td> ?  </td> </tr>
+<tr> <td> addr a   </td> <td> ?     </td> <td> :heavy_check_mark: </td> <td> ?   </td> </tr>
+<tr> <td> method m        </td> <td> ?      </td> <td> :x: </td> <td> ?   </td> </tr>
+</tbody>
+</table>
+
+
 ## TEAL v7
 
 <table>
