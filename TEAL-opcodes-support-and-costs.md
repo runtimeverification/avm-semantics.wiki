@@ -10,7 +10,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> int i    </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
 <tr> <td> byte b   </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?  </td> </tr>
 <tr> <td> addr a   </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
-<tr> <td> method m </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
+<tr> <td> method m </td> <td> ?      </td> <td> not implemented         </td> <td> ?   </td> </tr>
 </tbody>
 </table>
 
