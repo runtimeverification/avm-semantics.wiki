@@ -131,19 +131,19 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> gtxns f           </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> gtxnsa f i        </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> assert            </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> dig n             </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> swap              </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> select            </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> getbit            </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> setbit            </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> getbyte           </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> setbyte           </td> <td> 3      </td> <td> :heavy_check_mark: </td> <td> 1      </td> </tr>
-<tr> <td> min_balance       </td> <td> 3      </td> <td> :heavy_check_mark:                </td> <td> 1      </td> </tr>
-<tr> <td> pushbytes bytes   </td> <td> 3      </td> <td>:heavy_check_mark:  </td> <td> 1      </td> </tr>
-<tr> <td> pushint uint      </td> <td> 3      </td> <td>:heavy_check_mark:  </td> <td> 1      </td> </tr>
+<tr> <td> gtxns f           </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> gtxnsa f i        </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> assert            </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> dig n             </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> swap              </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> select            </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> getbit            </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> setbit            </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> getbyte           </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> setbyte           </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> min_balance       </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> pushbytes bytes   </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> pushint uint      </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
 </tbody>
 </table>
 
