@@ -92,35 +92,35 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> divmodw           </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 20      </td> </tr>
-<tr> <td> gload t i         </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> gloads i          </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1     </td> </tr>
-<tr> <td> gaid t            </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> gaids             </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> callsub target    </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> retsub            </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> shl               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> shr               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> sqrt              </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 4      </td> </tr>
-<tr> <td> bitlen            </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> exp               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> expw              </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b+                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 10     </td> </tr>
-<tr> <td> b-                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 10     </td> </tr>
-<tr> <td> b/                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 20     </td> </tr>
-<tr> <td> b*                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 20     </td> </tr>
-<tr> <td> b<                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b>                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b<=               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b>=               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b==               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b!=               </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> b%                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 20     </td> </tr>
-<tr> <td> b|                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 6      </td> </tr>
-<tr> <td> b&                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 6      </td> </tr>
-<tr> <td> b^                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 6      </td> </tr>
-<tr> <td> b~                </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 4      </td> </tr>
-<tr> <td> bzero             </td> <td> 4      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
+<tr> <td> divmodw           </td> <td> 4      </td> <td> implemented, not tested </td> <td> 20      </td> </tr>
+<tr> <td> gload t i         </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> gloads i          </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1     </td> </tr>
+<tr> <td> gaid t            </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> gaids             </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> callsub target    </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> retsub            </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> shl               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> shr               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> sqrt              </td> <td> 4      </td> <td> implemented, but is currently too slow on symbolic execution </td> <td> 4      </td> </tr>
+<tr> <td> bitlen            </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> exp               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> expw              </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b+                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 10     </td> </tr>
+<tr> <td> b-                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 10     </td> </tr>
+<tr> <td> b/                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 20     </td> </tr>
+<tr> <td> b*                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 20     </td> </tr>
+<tr> <td> b<                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b>                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b<=               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b>=               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b==               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b!=               </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> b%                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 20     </td> </tr>
+<tr> <td> b|                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 6      </td> </tr>
+<tr> <td> b&                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 6      </td> </tr>
+<tr> <td> b^                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 6      </td> </tr>
+<tr> <td> b~                </td> <td> 4      </td> <td> tested (unit)           </td> <td> 4      </td> </tr>
+<tr> <td> bzero             </td> <td> 4      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 </tbody>
 </table>
 
