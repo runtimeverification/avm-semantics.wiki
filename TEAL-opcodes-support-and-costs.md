@@ -187,56 +187,56 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Supported </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> err           </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> sha256        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 35     </td> </tr>
-<tr> <td> keccak256     </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 130    </td> </tr>
-<tr> <td> sha512_256    </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 45     </td> </tr>
-<tr> <td> ed25519verify </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1900   </td> </tr>
-<tr> <td> +             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> -             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> /             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> *             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> <             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> >             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> <=            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> >=            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> &&            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> ||            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> ==            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> !=            </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> !             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> len           </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> itob          </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> btoi          </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> %             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> |             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> &             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> ^             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> ~             </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> mulw          </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intcblock     </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intc i        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intc_0 i      </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intc_1        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intc_2        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> intc_3        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytecblock    </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytec i       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytec_0       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytec_1       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytec_2       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> bytec_3       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> arg n         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> arg_0         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> arg_1         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> arg_2         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> arg_3         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> txn f         </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> global f      </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> gtxn t f      </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> load i        </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> store i       </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> pop           </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
-<tr> <td> dup           </td> <td> 1      </td> <td>:heavy_check_mark:    </td> <td> 1      </td> </tr>
+<tr> <td> err           </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> sha256        </td> <td> 1      </td> <td> implemented, not tested </td> <td> 35     </td> </tr>
+<tr> <td> keccak256     </td> <td> 1      </td> <td> implemented, not tested </td> <td> 130    </td> </tr>
+<tr> <td> sha512_256    </td> <td> 1      </td> <td> implemented, not tested </td> <td> 45     </td> </tr>
+<tr> <td> ed25519verify </td> <td> 1      </td> <td> not implemented         </td> <td> 1900   </td> </tr>
+<tr> <td> +             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> -             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> /             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> *             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> <             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> >             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> <=            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> >=            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> &&            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> ||            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> ==            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> !=            </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> !             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> len           </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> itob          </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> btoi          </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> %             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> |             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> &             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> ^             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> ~             </td> <td> 1      </td> <td> implemented, but might be incorrectly handling signedness </td> <td> 1      </td> </tr>
+<tr> <td> mulw          </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intcblock     </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intc i        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intc_0 i      </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intc_1        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intc_2        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> intc_3        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytecblock    </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytec i       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytec_0       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytec_1       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytec_2       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> bytec_3       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> arg n         </td> <td> 1      </td> <td> not implemented (logic sig specific) </td> <td> 1      </td> </tr>
+<tr> <td> arg_0         </td> <td> 1      </td> <td> not implemented (logic sig specific) </td> <td> 1      </td> </tr>
+<tr> <td> arg_1         </td> <td> 1      </td> <td> not implemented (logic sig specific) </td> <td> 1      </td> </tr>
+<tr> <td> arg_2         </td> <td> 1      </td> <td> not implemented (logic sig specific) </td> <td> 1      </td> </tr>
+<tr> <td> arg_3         </td> <td> 1      </td> <td> not implemented (logic sig specific) </td> <td> 1      </td> </tr>
+<tr> <td> txn f         </td> <td> 1      </td> <td> tested (unit), but not for all fields </td> <td> 1      </td> </tr>
+<tr> <td> global f      </td> <td> 1      </td> <td> tested (unit), but not for all fields </td> <td> 1      </td> </tr>
+<tr> <td> gtxn t f      </td> <td> 1      </td> <td> tested (unit), but not for all fields </td> <td> 1      </td> </tr>
+<tr> <td> load i        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> store i       </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> pop           </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
+<tr> <td> dup           </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 </tbody>
 </table>
