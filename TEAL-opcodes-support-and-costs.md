@@ -7,10 +7,10 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> int i </td> <td> ?      </td> <td> :heavy_check_mark: </td> <td> ?   </td> </tr>
-<tr> <td> byte b    </td> <td> ?      </td> <td> :heavy_check_mark: </td> <td> ?  </td> </tr>
-<tr> <td> addr a   </td> <td> ?     </td> <td> :heavy_check_mark: </td> <td> ?   </td> </tr>
-<tr> <td> method m        </td> <td> ?      </td> <td> :x: </td> <td> ?   </td> </tr>
+<tr> <td> int i    </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
+<tr> <td> byte b   </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?  </td> </tr>
+<tr> <td> addr a   </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
+<tr> <td> method m </td> <td> ?      </td> <td> implemented, not tested </td> <td> ?   </td> </tr>
 </tbody>
 </table>
 
@@ -22,14 +22,14 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> replace2 s  </td> <td> 7      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> replace3    </td> <td> 7      </td> <td> :x: </td> <td> 1  </td> </tr>
-<tr> <td> base64_decode e   </td> <td> 7      </td> <td> :x: </td> <td> 1 + 1 per 16 bytes of A   </td> </tr>
-<tr> <td> json_ref r        </td> <td> 7      </td> <td> :x: </td> <td> 25 + 2 per 7 bytes of A   </td> </tr>
-<tr> <td> ed25519verify_bare          </td> <td> 7      </td> <td> :x: </td> <td> 1900   </td> </tr>
-<tr> <td> sha3_256       </td> <td> 7      </td> <td> :x: </td> <td> 130   </td> </tr>
-<tr> <td> vrf_verify s            </td> <td> 7      </td> <td> :x: </td> <td> 5700   </td> </tr>
-<tr> <td> block f         </td> <td> 7      </td> <td> :x: </td> <td> 1   </td> </tr>
+<tr> <td> replace2 s         </td> <td> 7      </td> <td> not implemented </td> <td> 1   </td> </tr>
+<tr> <td> replace3           </td> <td> 7      </td> <td> not implemented </td> <td> 1  </td> </tr>
+<tr> <td> base64_decode e    </td> <td> 7      </td> <td> not implemented </td> <td> 1 + 1 per 16 bytes of A   </td> </tr>
+<tr> <td> json_ref r         </td> <td> 7      </td> <td> not implemented </td> <td> 25 + 2 per 7 bytes of A   </td> </tr>
+<tr> <td> ed25519verify_bare </td> <td> 7      </td> <td> not implemented </td> <td> 1900   </td> </tr>
+<tr> <td> sha3_256           </td> <td> 7      </td> <td> not implemented </td> <td> 130   </td> </tr>
+<tr> <td> vrf_verify s       </td> <td> 7      </td> <td> not implemented </td> <td> 5700   </td> </tr>
+<tr> <td> block f            </td> <td> 7      </td> <td> not implemented </td> <td> 1   </td> </tr>
 </tbody>
 </table>
 
@@ -40,15 +40,15 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> acct_params_get f  </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> bsqrt              </td> <td> 6      </td> <td> :x: </td> <td> 40  </td> </tr>
-<tr> <td> divw               </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> itxn_next          </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> gitxn t f          </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> gitxna t f i       </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> gloadss            </td> <td> 6      </td> <td> :heavy_check_mark: </td> <td> 1   </td> </tr>
-<tr> <td> itxnas f           </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
-<tr> <td> gitxnas t f        </td> <td> 6      </td> <td> :x: </td> <td> 1   </td> </tr>
+<tr> <td> acct_params_get f  </td> <td> 6      </td> <td> not implemented </td> <td> 1   </td> </tr>
+<tr> <td> bsqrt              </td> <td> 6      </td> <td> not implemented </td> <td> 40  </td> </tr>
+<tr> <td> divw               </td> <td> 6      </td> <td> not implemented </td> <td> 1   </td> </tr>
+<tr> <td> itxn_next          </td> <td> 6      </td> <td> implemented, not tested </td> <td> 1   </td> </tr>
+<tr> <td> gitxn t f          </td> <td> 6      </td> <td> implemented, not tested </td> <td> 1   </td> </tr>
+<tr> <td> gitxna t f i       </td> <td> 6      </td> <td> implemented, not tested </td> <td> 1   </td> </tr>
+<tr> <td> gloadss            </td> <td> 6      </td> <td> implemented, not tested </td> <td> 1   </td> </tr>
+<tr> <td> itxnas f           </td> <td> 6      </td> <td> not implemented </td> <td> 1   </td> </tr>
+<tr> <td> gitxnas t f        </td> <td> 6      </td> <td> not implemented </td> <td> 1   </td> </tr>
 </tbody>
 </table>
 
