@@ -59,29 +59,29 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> ecdsa_verify       </td> <td> 5      </td> <td> :x:                   </td> <td> 1700   </td> </tr>
-<tr> <td> ecdsa_pk_decompress</td> <td> 5      </td> <td> :x:                   </td> <td> 650    </td> </tr>
-<tr> <td> ecdsa_pk_recover   </td> <td> 5      </td> <td> :x:                   </td> <td> 2000   </td> </tr>
-<tr> <td> loads              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> stores             </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> cover              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> uncover            </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> extract            </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> extract3           </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> extract_uint16     </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> extract_uint32     </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> extract_uint64     </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> app_params_get     </td> <td> 5      </td> <td> :x:                  </td> <td> 1      </td> </tr>
-<tr> <td> log                </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> itxn_begin         </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> itxn_field         </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> itxn_submit        </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> itxn               </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> itxna              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> txnas              </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> gtxnas             </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> gtxnsas            </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
-<tr> <td> args               </td> <td> 5      </td> <td> :heavy_check_mark:   </td> <td> 1      </td> </tr>
+<tr> <td> ecdsa_verify       </td> <td> 5      </td> <td> not implemented </td> <td> 1700   </td> </tr>
+<tr> <td> ecdsa_pk_decompress</td> <td> 5      </td> <td> not implemented </td> <td> 650    </td> </tr>
+<tr> <td> ecdsa_pk_recover   </td> <td> 5      </td> <td> not implemented </td> <td> 2000   </td> </tr>
+<tr> <td> loads              </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> stores             </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> cover              </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> uncover            </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> extract            </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> extract3           </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> extract_uint16     </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> extract_uint32     </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> extract_uint64     </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> app_params_get     </td> <td> 5      </td> <td> not implemented </td> <td> 1      </td> </tr>
+<tr> <td> log                </td> <td> 5      </td> <td> tested (unit)   </td> <td> 1      </td> </tr>
+<tr> <td> itxn_begin         </td> <td> 5      </td> <td> implemented, not tested </td> <td> 1      </td> </tr>
+<tr> <td> itxn_field         </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> itxn_submit        </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> itxn               </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> itxna              </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> txnas              </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> gtxnas             </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> gtxnsas            </td> <td> 5      </td> <td> implemented, not tested   </td> <td> 1      </td> </tr>
+<tr> <td> args               </td> <td> 5      </td> <td> not implemented (logic sig specific)   </td> <td> 1      </td> </tr>
 </tbody>
 </table>
 
@@ -131,8 +131,8 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> gtxns f           </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
-<tr> <td> gtxnsa f i        </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
+<tr> <td> gtxns f           </td> <td> 3      </td> <td> tested (unit), but not for all fields </td> <td> 1      </td> </tr>
+<tr> <td> gtxnsa f i        </td> <td> 3      </td> <td> tested (unit), but not for all fields </td> <td> 1      </td> </tr>
 <tr> <td> assert            </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
 <tr> <td> dig n             </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
 <tr> <td> swap              </td> <td> 3      </td> <td> tested (unit) </td> <td> 1      </td> </tr>
@@ -212,7 +212,7 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <td> |             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 <tr> <td> &             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 <tr> <td> ^             </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
-<tr> <td> ~             </td> <td> 1      </td> <td> implemented, but might be incorrectly handling signedness </td> <td> 1      </td> </tr>
+<tr> <td> ~             </td> <td> 1      </td> <td> implemented, but might be incorrectly handling signedness (check all bit arithmetic operators too) </td> <td> 1      </td> </tr>
 <tr> <td> mulw          </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 <tr> <td> intcblock     </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
 <tr> <td> intc i        </td> <td> 1      </td> <td> tested (unit)           </td> <td> 1      </td> </tr>
