@@ -154,29 +154,29 @@ The purpose of the page is to keep track which opcodes are supported by our TEAL
 <tr> <th> Opcode        </th> <th> TEAL V </th> <th> Status </th> <th> Cost </th>  </tr>
 </thead>
 <tbody>
-<tr> <td> addw                 </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> txna f i             </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> gtxna t f i          </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> concat               </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> substring s e        </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> substring3           </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> dup2                 </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> balance              </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_opted_in         </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_local_get        </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_local_get_ex     </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_global_get       </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_global_get_ex    </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_local_put        </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_global_put       </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_local_del        </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> app_global_del       </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> asset_holding_get i  </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> asset_params_get i   </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> return               </td> <td> 2      </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> bnz target           </td> <td> 2 (4)  </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> bz target            </td> <td> 2 (4)  </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
-<tr> <td> b target             </td> <td> 2 (4)  </td> <td> :heavy_check_mark: </td> <td> 1 </td> </tr>
+<tr> <td> addw                 </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> txna f i             </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> gtxna t f i          </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> concat               </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> substring s e        </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> substring3           </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> dup2                 </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> balance              </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_opted_in         </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_local_get        </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_local_get_ex     </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_global_get       </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_global_get_ex    </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_local_put        </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_global_put       </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_local_del        </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> app_global_del       </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> asset_holding_get i  </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> asset_params_get i   </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> return               </td> <td> 2      </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> bnz target           </td> <td> 2 (4)  </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> bz target            </td> <td> 2 (4)  </td> <td> tested (unit) </td> <td> 1 </td> </tr>
+<tr> <td> b target             </td> <td> 2 (4)  </td> <td> tested (unit) </td> <td> 1 </td> </tr>
 </tbody>
 </table>
 
